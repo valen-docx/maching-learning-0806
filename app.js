@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
-import { test } from "./backend/controllers/pelicula.controllers.js";
+import { test } from "./backend/controllers/prediccion.controllers.js";
 
 dotenv.config();
 mongoose.connect(process.env.url_bd)
